@@ -2,8 +2,6 @@
   <img src="assets/readme-title.png" alt="我的世界武器 Skill — 32×32 像素武器工作流" width="100%" />
 </p>
 
-# 我的世界武器 Skill / Minecraft Weapon Skill
-
 A 32×32 pixel-art toolkit for Minecraft weapons, plus the Fabric 1.21.1 weapon mod used to test it.
 
 ![Selected weapon concepts](docs/images/weapon_selection_4.png)
